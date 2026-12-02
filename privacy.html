@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Phaethorian League</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="top"><div class="wrap"><a class="wordmark" href="index.html">Phaethorian League</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="commands.html">Commands</a><a href="support.html">Support</a><a href="terms.html">Terms</a><a href="privacy.html" aria-current="page">Privacy</a></nav></div></header>
+<main id="content" class="wrap" tabindex="-1">
+  <header class="page-title">
+    <p class="eyebrow">Effective December 3, 2026</p>
+    <h1>Privacy policy</h1>
+    <p>This policy covers the public Phaethorian League Discord bot and this website. The public operator is the Project Seekers Development Team, an independent development team. The primary maintainer is PeniciliumCiel. This policy takes effect on December 3, 2026.</p>
+  </header>
+  <section class="sections">
+    <article>
+      <h2>What the bot handles</h2>
+      <p>The bot uses Discord user, server, channel, and message IDs, and checks role and permission information to route commands and enforce access. Saved game data includes player IDs, optional bios or names, progression, inventory, balances, and activity state. Classic profile, inventory, balance, and ranking commands can show player information to others in the same guild. The Ashenhold preview also shows chosen trail names and XP in its guild rankings.</p>
+      <p>Ticket records include participant and channel IDs, status, and timestamps. When an opener or staff member archives a ticket, or staff delete it through the bot, the bot can read up to 500 recent messages and store a transcript with author names and IDs, timestamps, text, embed summaries, and attachment links. It can send a copy to a configured Discord staff log channel if the bot’s access checks pass.</p>
+    </article>
+    <article>
+      <h2>Why the bot uses data and who processes it</h2>
+      <p>The bot uses this data to run commands, restore game progress, manage tickets, and maintain dashboards. Discord handles messages, interactions, and shared results. Wispbyte hosts the public bot and processes runtime and stored data. CM13 polling reads public aggregate server observations, such as player counts, round state, and map. The optional fox command requests an image URL from RandomFox.</p>
+    </article>
+    <article>
+      <h2>Storage and retention</h2>
+      <p>The bot stores feature records in SQLite. Game records are kept as needed to provide gameplay. Ticket records and transcripts are kept as needed for support, unresolved disputes, security investigations, or applicable obligations. Public aggregate CM13 statistics may be kept for historical analysis. Logs and backups are kept as needed for troubleshooting, security, and recovery, subject to the operator’s and hosting provider’s capabilities. The bot has no automated privacy deletion schedule. Deleting a Discord ticket channel leaves any saved SQLite transcript intact. A transcript posted to Discord or retained by guild staff may need to be removed separately. Backup copies may remain until they can be removed through the applicable backup process.</p>
+    </article>
+    <article>
+      <h2>Access, correction, and deletion requests</h2>
+      <p>Use the private Discord ticket route on <a href="support.html">Support</a> to ask for access, correction, or deletion. PeniciliumCiel handles requests and may verify that the requester is entitled to the records. Requests are handled manually within the operator’s access and capabilities. The live public bot has no self-service privacy controls. The operator may need to coordinate separately with guild staff or Discord for copies outside the bot’s SQLite database.</p>
+    </article>
+    <article>
+      <h2>Website visits and updates</h2>
+      <p>This static site contains no forms, analytics scripts, or application cookies. When hosted on GitHub Pages, GitHub logs visitors’ IP addresses for security, including visits from people who are signed out. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s Privacy Statement</a> for its handling of visits. Updates to this policy will be dated when published.</p>
+    </article>
+  </section>
+</main>
+<footer><div class="wrap"><span>Phaethorian League</span><nav aria-label="Footer"><a href="support.html">Support</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav></div></footer>
+</body>
+</html>
